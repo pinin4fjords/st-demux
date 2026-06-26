@@ -1,0 +1,2 @@
+sample,fastq_1,fastq_2
+PATIENT-002,s3://demo-bucket/PATIENT-002_R1.fastq.gz,s3://demo-bucket/PATIENT-002_R2.fastq.gz
